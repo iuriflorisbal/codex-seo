@@ -1,0 +1,29 @@
+{
+  "name": "codex-seo",
+  "version": "1.0.0",
+  "description": "Auditoria SEO técnica, on-page, performance, concorrentes e Search Console para projetos web.",
+  "author": {
+    "name": "iuriflorisbal",
+    "url": "https://github.com/iuriflorisbal"
+  },
+  "homepage": "https://github.com/iuriflorisbal/codex-seo",
+  "repository": "https://github.com/iuriflorisbal/codex-seo",
+  "license": "MIT",
+  "keywords": ["seo", "pagespeed", "lighthouse", "search-console", "core-web-vitals"],
+  "skills": "./.agents/skills/",
+  "interface": {
+    "displayName": "Codex SEO Auditor",
+    "shortDescription": "Auditoria SEO segura para projetos web",
+    "longDescription": "Revise SEO técnico, conteúdo on-page, PageSpeed, concorrentes e dados do Search Console sem alterar o layout visual.",
+    "developerName": "iuriflorisbal",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://github.com/iuriflorisbal/codex-seo",
+    "defaultPrompt": [
+      "Audite o SEO local deste projeto sem alterar o layout.",
+      "Analise o PageSpeed desta URL em mobile e desktop.",
+      "Analise este export do Search Console e priorize oportunidades."
+    ],
+    "brandColor": "#0F766E"
+  }
+}

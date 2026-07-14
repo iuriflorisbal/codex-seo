@@ -1,0 +1,3 @@
+# Opcional: copie estas linhas para seu .gitignore se não quiser versionar respostas brutas/cache SEO
+seo/pagespeed/*.json
+seo/serp-cache/*.json

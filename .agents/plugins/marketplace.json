@@ -1,0 +1,21 @@
+{
+  "name": "iuriflorisbal-seo",
+  "interface": {
+    "displayName": "Iuri Florisbal — SEO"
+  },
+  "plugins": [
+    {
+      "name": "codex-seo",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/iuriflorisbal/codex-seo.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

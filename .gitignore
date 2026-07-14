@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+.plugin-scaffold/
+seo/pagespeed/*.json
+seo/serp-cache/*.json

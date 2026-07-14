@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO Auditor"
+  short_description: "Auditoria SEO técnica, on-page e performance"
+  default_prompt: "Use $seo-auditor para auditar o SEO deste projeto sem alterar o layout visual."
